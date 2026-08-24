@@ -1,0 +1,33 @@
+# Python cache and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+
+# Test, coverage, and tool output
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Generated training runs and model artifacts
+/out/
+/projects/out/
+checkpoints/
+outputs/
+*.pt
+*.pth
+*.ckpt
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/

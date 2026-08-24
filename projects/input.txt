@@ -1,0 +1,177 @@
+hello world
+
+this is a small character level language model.
+the model learns by reading sequences of characters.
+at every position, it predicts the character that should come next.
+the prediction is not always correct at first.
+training gradually adjusts the parameters of the neural network.
+
+a transformer receives a sequence of token ids.
+each token id is converted into an embedding vector.
+a position embedding tells the model where each token appears.
+the token embedding and the position embedding are added together.
+the resulting vectors pass through several transformer blocks.
+
+inside each transformer block, self attention allows tokens to exchange information.
+a query asks what information is needed.
+a key describes what information a token contains.
+a value carries the information that may be passed forward.
+attention scores are calculated from queries and keys.
+a causal mask prevents the model from seeing future characters.
+
+multi head attention performs several attention operations in parallel.
+each head can learn a different relationship between characters.
+one head may focus on nearby characters.
+another head may recognize repeated words.
+another head may learn punctuation or sentence structure.
+the outputs of all heads are joined together.
+
+after attention, the model applies a feed forward neural network.
+this network processes each position independently.
+residual connections help information flow through the model.
+layer normalization keeps the activations numerically stable.
+dropout introduces noise during training and reduces overfitting.
+
+the final layer produces logits.
+a logit is an unnormalized score for a possible next character.
+softmax converts logits into probabilities.
+cross entropy compares the predicted probabilities with the correct target.
+backpropagation calculates gradients for every trainable parameter.
+the optimizer uses those gradients to update the model.
+
+hello transformer.
+hello neural network.
+hello deep learning.
+hello machine learning.
+hello artificial intelligence.
+hello pytorch.
+hello min gpt.
+
+a dataset provides examples to the trainer.
+each example contains an input sequence and a target sequence.
+the target sequence is shifted by one character.
+for example, the input abc has the target bcd.
+the model therefore learns next character prediction.
+
+a batch contains several examples.
+the batch dimension allows parallel computation.
+the sequence dimension contains positions in each example.
+the embedding dimension stores the hidden representation.
+the vocabulary dimension contains one score for every possible character.
+
+suppose the batch size is two.
+suppose the sequence length is thirty two.
+suppose the embedding dimension is one hundred ninety two.
+the token ids then have shape two by thirty two.
+the embeddings have shape two by thirty two by one hundred ninety two.
+the logits have shape two by thirty two by the vocabulary size.
+
+training repeats the same basic cycle.
+first, the data loader creates a batch.
+second, the tensors move to the selected device.
+third, the model performs a forward pass.
+fourth, the loss is calculated.
+fifth, backward propagation computes gradients.
+sixth, gradient clipping limits excessively large gradients.
+seventh, the optimizer updates the parameters.
+finally, a callback prints information or generates sample text.
+
+the model begins with random parameters.
+its early predictions are almost random.
+after several iterations, common character patterns become more likely.
+after more training, words may begin to appear.
+with enough data and computation, sentences become more coherent.
+
+small datasets are useful for testing code.
+large datasets are needed for meaningful language modeling.
+a model can memorize a tiny dataset very quickly.
+memorization is different from generalization.
+generalization means learning patterns that work on unseen examples.
+
+the block size determines the maximum context length.
+a block size of thirty two means the model sees at most thirty two previous characters.
+longer context can provide more information.
+however, longer context requires more memory and computation.
+attention cost grows roughly with the square of the sequence length.
+
+the batch size determines how many sequences are processed together.
+a larger batch may produce smoother gradient estimates.
+a smaller batch uses less memory.
+the learning rate controls the size of each optimizer update.
+a learning rate that is too large may make training unstable.
+a learning rate that is too small may make training very slow.
+
+adam w is an optimization algorithm.
+it tracks moving averages of gradients.
+it also tracks moving averages of squared gradients.
+these statistics adapt the update size for each parameter.
+weight decay discourages parameters from growing unnecessarily large.
+
+temperature changes the sharpness of sampled probabilities.
+a low temperature makes the model more confident and repetitive.
+a high temperature makes the model more random.
+top k sampling keeps only the most likely candidates.
+multinomial sampling selects one token according to the resulting probabilities.
+
+generation begins with an initial context.
+the model predicts a probability distribution for the next character.
+one character is sampled and appended to the sequence.
+the longer sequence is passed into the model again.
+this process repeats until the desired number of characters has been generated.
+
+hello world.
+hello model.
+hello training.
+hello attention.
+hello embeddings.
+hello gradients.
+hello optimizer.
+hello generation.
+
+learning source code requires careful tracing.
+follow each variable from its origin.
+check every tensor shape.
+check every device.
+check every data type.
+check every configuration value.
+when an error appears, identify the violated invariant.
+then trace where the invalid value originated.
+
+a token id must be an integer.
+a token id must be smaller than the vocabulary size.
+the sequence length must not exceed the block size.
+the embedding dimension must be divisible by the number of heads.
+logits and targets must represent the same positions.
+all tensors in one operation must use compatible devices.
+
+debugging becomes easier when assumptions are written explicitly.
+assertions can detect invalid values early.
+small experiments can isolate one operation.
+printing tensor shapes can reveal incorrect reshaping.
+checking the vocabulary can reveal unknown characters.
+checking the current directory can reveal missing files.
+
+the purpose of this corpus is to test a character level transformer.
+it contains repeated technical vocabulary and ordinary sentences.
+the repetition helps a very small model learn recognizable patterns.
+the text is intentionally simple.
+the model should eventually generate fragments related to transformers and training.
+
+hello world.
+this model predicts the next character.
+this model learns from examples.
+this model uses causal self attention.
+this model cannot see future targets.
+this model improves through gradient descent.
+
+the experiment starts now.
+the data enters the model.
+the loss is calculated.
+the gradients flow backward.
+the optimizer updates the parameters.
+the cycle repeats.
+the generated text slowly becomes more structured.
+
+hello transformer.
+hello character model.
+hello min gpt.
